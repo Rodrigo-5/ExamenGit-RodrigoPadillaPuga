@@ -8,7 +8,9 @@ public class Tarea {
         this.titulo = titulo;
         this.completada = false;
     }
-
+    public void marcarCompletada() {
+        this.completada = true;
+    }
     public void mostrarInfo() {
         System.out.println("Tarea: " + titulo);
     }
