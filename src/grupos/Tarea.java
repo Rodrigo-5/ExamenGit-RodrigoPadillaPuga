@@ -12,7 +12,10 @@ public class Tarea {
         this.completada = true;
     }
     public void mostrarInfo() {
-    	String estado = completada ? "Completada" : "Estado: por hacer";
+
+
+    	String estado = completada ? "Completada" : " Estado: Pendiente";
+
         System.out.println("Tarea: " + titulo + " - " + estado);
     }
 }
